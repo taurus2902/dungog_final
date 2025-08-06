@@ -1,0 +1,815 @@
+.header{
+  display:flex;
+  background-image: url(image\ 14.png);
+  background-position: center;
+  width: 100%;
+  height:135rem;
+}
+.rectangle-7 {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 1) 0%);
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.22);
+  border-width: 10px;
+  width: 374px;
+  height: 435px;
+  position: absolute;
+  left: 79px;
+  top: 314px;
+}
+.monthly-500-00-for-5-years {
+  color: #000000;
+  text-align: center;
+  text-transform: uppercase;
+  position: absolute;
+  left: 99px;
+  top: 613px;
+  width: 267px;
+}
+.monthly-500-00-for-5-years-span {
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+}
+.monthly-500-00-for-5-years-span2 {
+  font-family: "Poppins-Black", sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+}
+.legacy-casket {
+  color: #000000;
+  text-align: center;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 110px;
+  top: 573px;
+}
+.image-2 {
+  width: 373px;
+  height: 222px;
+  position: absolute;
+  left: 89px;
+  top: 322px;
+  object-fit: cover;
+  aspect-ratio: 354/222;
+}
+.group-2 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-8 {
+  width: 352px;
+  height: 435px;
+  position: absolute;
+  left: 561px;
+  top: 330px;
+  overflow: visible;
+}
+.monthly-650-00-for-4-5-years {
+  color: #000000;
+  text-align: center;
+  text-transform: uppercase;
+  position: absolute;
+  left: 594px;
+  top: 613px;
+  width: 278px;
+}
+.monthly-650-00-for-4-5-years-span {
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+}
+.monthly-650-00-for-4-5-years-span2 {
+  font-family: "Poppins-Black", sans-serif;
+  font-size: 15px;
+  font-weight: 900;
+}
+.monthly-650-00-for-4-5-years-span3 {
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+}
+.monthly-650-00-for-4-5-years-span4 {
+  font-family: "Poppins-Black", sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.05em;
+  font-weight: 900;
+}
+.rectangle-9 {
+  width: 352px;
+  height: 455px;
+  position: absolute;
+  left: 561px;
+  top: 19.5rem;
+  overflow: visible;
+}
+
+.image-3 {
+  width: 326px;
+  height: 215px;
+  position: absolute;
+  left: 572px;
+  top: 323px;
+  object-fit: cover;
+  aspect-ratio: 326/215;
+}
+.the-serenity {
+  color: #000000;
+  text-align: left;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 590px;
+  top: 573px;
+  width: 239px;
+  height: 40px;
+}
+.group-3 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-72 {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 1) 49.03846085071564%
+  );
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.22);
+  border-width: 10px;
+  width: 335px;
+  height: 435px;
+  position: absolute;
+  left: 1026px;
+  top: 310px;
+}
+.monthly-1000-00-for-5-years-monthly-690-00-for-7-years {
+  color: #000000;
+  text-align: center;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1054px;
+  top: 620px;
+  width: 271px;
+}
+.monthly-1000-00-for-5-years-monthly-690-00-for-7-years-span {
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+}
+.monthly-1000-00-for-5-years-monthly-690-00-for-7-years-span2 {
+  font-family: "Poppins-ExtraBold", sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 800;
+  text-decoration: underline;
+}
+.monthly-1000-00-for-5-years-monthly-690-00-for-7-years-span3 {
+  font-family: "Poppins-ExtraBold", sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 800;
+}
+.monthly-1000-00-for-5-years-monthly-690-00-for-7-years-span4 {
+  font-family: "Poppins-Black", sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 900;
+}
+.monthly-1000-00-for-5-years-monthly-690-00-for-7-years-span5 {
+  font-family: "Poppins-Black", sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 900;
+}
+.monthly-1000-00-for-5-years-monthly-690-00-for-7-years-span6 {
+  font-family: "Poppins-Black", sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 900;
+  text-decoration: underline;
+}
+.monthly-1000-00-for-5-years-monthly-690-00-for-7-years-span7 {
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 14px;
+  line-height: 25px;
+  font-weight: 500;
+}
+.monthly-1000-00-for-5-years-monthly-690-00-for-7-years-span8 {
+  font-family: "Poppins-Black", sans-serif;
+  font-size: 15px;
+  line-height: 25px;
+  font-weight: 900;
+}
+.image-4 {
+  width: 338px;
+  height: 222px;
+  position: absolute;
+  left:64.5rem;
+  top: 320px;
+  object-fit: cover;
+  aspect-ratio: 318/222;
+}
+.lumina-light {
+  color: #000000;
+  text-align: left;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1059px;
+  top: 573px;
+}
+.group-4 {
+  position: absolute;
+  inset: 0;
+}
+.home {
+  color: #ffffff;
+  text-align: center;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 40px;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 15px;
+  top: 37px;
+  width: 267px;
+  height: 112px;
+  -webkit-text-stroke: 1px #1c1c1c;
+}
+.line-2 {
+  width: 148px;
+  height: 0px;
+  position: absolute;
+  left: 75px;
+  top: 118px;
+  overflow: visible;
+}
+.contacts {
+  color: #ffffff;
+  text-align: center;
+  font-family: "InknutAntiqua-Black", sans-serif;
+  font-size: 32px;
+  font-weight: 900;
+  text-transform: uppercase;
+  position: absolute;
+  left: 840px;
+  top: 51px;
+  -webkit-text-stroke: 1px #ffffff;
+}
+.about-us {
+  color: #ffffff;
+  text-align: center;
+  font-family: "InknutAntiqua-Black", sans-serif;
+  font-size: 32px;
+  font-weight: 900;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1176px;
+  top: 50px;
+  -webkit-text-stroke: 1px #ffffff;
+}
+.our-service {
+  color: #ffffff;
+  text-align: center;
+  font-family: "InknutAntiqua-ExtraBold", sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  text-transform: uppercase;
+  position: absolute;
+  left: 482px;
+  top: 51px;
+  -webkit-text-stroke: 1px #ffffff;
+}
+.group-5 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-73 {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 1) 49.03846085071564%
+  );
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.22);
+  border-width: 10px;
+  width: 355px;
+  height: 435px;
+  position: absolute;
+  left: 89px;
+  top: 933px;
+}
+.rectangle-10 {
+  background: rgba(201, 208, 214, 0.81);
+  width: 356.5px;
+  height: 203px;
+  position: absolute;
+  left: 97px;
+  top: 942px;
+}
+.image-7 {
+  width: 20rem;
+  height: 180px;
+  position: absolute;
+  left: 108px;
+  top: 954px;
+  object-fit: cover;
+  aspect-ratio: 325/180;
+}
+.for-driver-and-gasoline-uses {
+  color: #000000;
+  text-align: left;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 144px;
+  top: 1223px;
+  -webkit-text-stroke: 1px rgba(0, 0, 0, 0);
+}
+._1-000-00 {
+  color: #000000;
+  text-align: left;
+  font-family: "InknutAntiqua-Black", sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+  text-transform: uppercase;
+  position: absolute;
+  left: 113px;
+  top: 1251px;
+}
+.for-more-service-like-another-vehicle-to-use-for-the-attendant {
+  color: #030303;
+  text-align: center;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 134px;
+  top: 1276px;
+  width: 260px;
+  height: 67px;
+  -webkit-text-stroke: 1px rgba(0, 0, 0, 0);
+}
+._500-00 {
+  color: #000000;
+  text-align: left;
+  text-transform: uppercase;
+  position: absolute;
+  left: 116px;
+  top: 1183px;
+}
+._500-00-span {
+  font-family: "InknutAntiqua-Black", sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+}
+._500-00-span2 {
+  font-family: "InknutAntiqua-Black", sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+}
+.add-charges {
+  color: #ffffff;
+  text-align: left;
+  font-family: "InknutAntiqua-Black", sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.1em;
+  font-weight: 900;
+  text-transform: uppercase;
+  position: absolute;
+  left: 106px;
+  top: 1151px;
+  -webkit-text-stroke: 1px #000000;
+}
+.group-6 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-74 {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 1) 49.03846085071564%
+  );
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.22);
+  border-width: 10px;
+  width: 364px;
+  height: 435px;
+  position: absolute;
+  left: 572px;
+  top: 933px;
+}
+.group-62 {
+  width: 304px;
+  height: 209px;
+  position: static;
+}
+.for-driver-and-gasoline-uses2 {
+  color: #000000;
+  text-align: left;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 635px;
+  top: 1214px;
+}
+._700-00 {
+  color: #000000;
+  text-align: left;
+  font-family: "InknutAntiqua-Black", sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+  text-transform: uppercase;
+  position: absolute;
+  left: 609px;
+  top: 1234px;
+}
+.for-more-service-like-another-vehicle-to-use-for-the-attendant2 {
+  color: #000000;
+  text-align: center;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 629px;
+  top: 1267px;
+  width: 274px;
+}
+._350-00 {
+  color: #000000;
+  text-align: left;
+  text-transform: uppercase;
+  position: absolute;
+  left: 609px;
+  top: 1178px;
+}
+._350-00-span {
+  font-family: "InknutAntiqua-Black", sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+}
+._350-00-span2 {
+  font-family: "InknutAntiqua-Black", sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+}
+.add-charges2 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.1em;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 599px;
+  top: 1151px;
+  -webkit-text-stroke: 1px #000000;
+}
+.rectangle-102 {
+  background: rgba(201, 208, 214, 0.81);
+  width: 365px;
+  height: 203px;
+  position: absolute;
+  left: 581px;
+  top: 942px;
+}
+.image-9 {
+  width: 362px;
+  height: 200px;
+  position: absolute;
+  left:582px;
+  top: 944px;
+  object-fit: cover;
+}
+.group-7 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-82 {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 1) 49.03846085071564%
+  );
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.22);
+  border-width: 10px;
+  width: 364px;
+  height: 435px;
+  position: absolute;
+  left: 1026px;
+  top: 933px;
+}
+.for-driver-and-gasoline-uses3 {
+  color: #000000;
+  text-align: left;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1084px;
+  top: 1212px;
+}
+._900-00 {
+  color: #000000;
+  text-align: left;
+  font-family: "InknutAntiqua-Black", sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1063px;
+  top: 1234px;
+}
+.for-more-service-like-another-vehicle-to-use-for-the-attendant3 {
+  color: #000000;
+  text-align: center;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1073px;
+  top: 1263px;
+  width: 285px;
+}
+._500-002 {
+  color: #000000;
+  text-align: left;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1062px;
+  top: 1178px;
+}
+._500-002-span {
+  font-family: "InknutAntiqua-Black", sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+}
+._500-002-span2 {
+  font-family: "InknutAntiqua-Black", sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+}
+.add-charges3 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.1em;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1056px;
+  top: 1151px;
+  -webkit-text-stroke: 1px #000000;
+}
+.rectangle-11 {
+  background: rgba(201, 208, 214, 0.81);
+  width: 365px;
+  height: 203px;
+  position: absolute;
+  left: 1035px;
+  top: 942px;
+}
+.image-8 {
+  width: 320px;
+  height: 200px;
+  position: absolute;
+  left: 1048px;
+  top: 945px;
+  object-fit: cover;
+}
+.group-9 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-75 {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 1) 49.03846085071564%
+  );
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.22);
+  border-width: 10px;
+  width: 370px;
+  height: 435px;
+  position: absolute;
+  left: 89px;
+  top: 1552px;
+}
+.rectangle-103 {
+  background: rgba(201, 208, 214, 0.81);
+  width: 345px;
+  height: 203px;
+  position: absolute;
+  left: 98px;
+  top: 1561px;
+}
+.image-10 {
+  width: 325px;
+  height: 180px;
+  position: absolute;
+  left: 108px;
+  top: 1574px;
+  object-fit: cover;
+}
+.monthly-650-00-for-5-years {
+  color: #000000;
+  text-align: center;
+  text-transform: uppercase;
+  position: absolute;
+  left: 121px;
+  top: 1830px;
+  width: 267px;
+}
+.monthly-650-00-for-5-years-span {
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+}
+.monthly-650-00-for-5-years-span2 {
+  font-family: "Poppins-Black", sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+}
+.timeless-memory {
+  color: #000000;
+  text-align: center;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 121px;
+  top: 1778px;
+}
+.group-10 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-83 {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 1) 49.03846085071564%
+  );
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.22);
+  border-width: 10px;
+  width: 364px;
+  height: 435px;
+  position: absolute;
+  left: 572px;
+  top: 1552px;
+}
+.monthly-500-00-for-5-years2 {
+  color: #000000;
+  text-align: center;
+  text-transform: uppercase;
+  position: absolute;
+  left: 604px;
+  top: 1830px;
+  width: 267px;
+}
+.monthly-500-00-for-5-years-2-span {
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+}
+.monthly-500-00-for-5-years-2-span2 {
+  font-family: "Poppins-Black", sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+}
+.legacy-essence {
+  color: #000000;
+  text-align: center;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 609px;
+  top: 1778px;
+}
+.rectangle-112 {
+  background: rgba(201, 208, 214, 0.81);
+  width: 345px;
+  height: 203px;
+  position: absolute;
+  left: 581px;
+  top: 1562px;
+}
+.image-11 {
+  width: 325px;
+  height: 180px;
+  position: absolute;
+  left: 38rem;
+  top: 1574px;
+  object-fit: cover;
+}
+.group-11 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-92 {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 1) 49.03846085071564%
+  );
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.22);
+  border-width: 10px;
+  width: 364px;
+  height: 435px;
+  position: absolute;
+  left: 1026px;
+  top: 1552px;
+}
+.rectangle-12 {
+  background: rgba(201, 208, 214, 0.81);
+  width: 345px;
+  height: 203px;
+  position: absolute;
+  left: 1035px;
+  top: 1562px;
+}
+.image-12 {
+  width: 325px;
+  height: 180px;
+  position: absolute;
+  left: 1048px;
+  top: 1585px;
+  object-fit: cover;
+}
+.monthly-750-00-for-5-years {
+  color: #000000;
+  text-align: center;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1048px;
+  top: 1827px;
+  width: 267px;
+}
+.monthly-750-00-for-5-years-span {
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+}
+.monthly-750-00-for-5-years-span2 {
+  font-family: "Poppins-Black", sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+}
+.majestic-peace {
+  color: #000000;
+  text-align: center;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1056px;
+  top: 1778px;
+}
+.group-12 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-13 {
+  background: #6c9397;
+  border-radius: 50px;
+  border-style: solid;
+  border-color: #273132;
+  border-width: 1px;
+  width: 328px;
+  height: 87px;
+  position: absolute;
+  left: 569px;
+  top: 2055px;
+}
+.more {
+  color: #ffffff;
+  text-align: center;
+  font-family: "InknutAntiqua-Medium", sans-serif;
+  font-size: 40px;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: absolute;
+  left: 659px;
+  top: 2047px;
+}

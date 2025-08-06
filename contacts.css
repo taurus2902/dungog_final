@@ -1,0 +1,154 @@
+body{
+    background-color:rgba(217, 189, 173, 1);
+    width:100%;
+}
+.header>img{
+    display:flex;
+    width: 50%;
+    height:43rem;
+    margin-left:1.5rem;
+    margin-top:7rem;
+}
+.text{
+    display:flex;
+    position: relative;
+    align-items: center;
+    font-family: Inknut antiqua;
+    font-size: 2rem;
+    font-weight: bolder;
+    letter-spacing: 20px;
+    bottom:49.5rem;
+    left:13rem;
+    color:black;
+}
+
+.info{
+    display: flex;
+    flex-direction: column ;
+    position: relative;
+    bottom: 53.5rem;
+    left:50rem;
+    font-family: inknut Antiqua;
+}
+
+.info-text{
+    display:flex;
+    font-weight: bolder;
+    position: relative;
+    font-size: 30px;
+    left:17rem;
+}
+.info-texts{
+    display:flex;
+    position: relative;
+    text-align: center;
+    line-height: 30px;
+    font-size: 25px;
+    left:2rem;
+    bottom:4rem;
+    width:650px;
+}
+
+.infos-text{
+    display:flex;
+    font-weight: bolder;
+    position: relative;
+    text-align: center;
+    font-size:27px;
+    left:14.2rem;
+    bottom:7.5rem;
+}
+.infoss-text{
+    display:flex;
+    position: relative;
+    text-align: center;
+    font-size: 23px;
+    left:14.5rem;
+    bottom: 12rem;
+}
+.info-text1{
+    display:flex;
+    font-weight: bolder;
+    position: relative;
+    text-align: center;
+    font-size:27px;
+    left:14.2rem;
+    bottom:16.5rem;
+
+}
+.infos-text1{
+    display:flex;
+    position: relative;
+    text-align: center;
+    font-size: 23px;
+    left:27.5rem;
+    bottom: 23.5rem;
+}
+.info-text2{
+    display:flex;
+    position: relative;
+    text-align: center;
+    font-weight: bolder;
+    line-height: 30px;
+    font-size: 25px;
+    left:8.5rem;
+    bottom:27rem;
+}
+
+.info-text3{
+    display:flex;
+    position: relative;
+    text-align: center;
+    font-weight: bolder;
+    line-height: 30px;
+    font-size: 25px;
+    left:8.5rem;
+    bottom:30rem;
+}
+.info-text4{
+    display:flex;
+    position: relative;
+    text-align: center;
+    font-weight: bold;
+    line-height: 30px;
+    font-size: 22px;
+    left:5.5rem;
+    bottom:31.5rem;
+    width: 600px;
+}
+.info-text5{
+    display:flex;
+    position: relative;
+    text-align: center;
+    font-weight: bolder;
+    line-height: 30px;
+    font-size: 22px;
+    bottom:33rem;
+    width: 700px;
+}
+.info-text6{
+    display:flex;
+    position: relative;
+    text-align: center;
+    font-weight: bolder;
+    line-height: 30px;
+    font-size: 22px;
+    left:10rem;
+    bottom:35rem;
+    width: 500px;
+}
+
+
+@media screen and (max-width: 208px) {
+    .text {
+        font-size: 1.5rem;
+        letter-spacing: 0.5rem;
+    }
+
+    .info-text, .info-texts, .infos-text, .infoss-text,
+    .info-text1, .infos-text1, .info-text2, .info-text3,
+    .info-text4, .info-text5, .info-text6 {
+        font-size: 1rem;
+        line-height: 1.4;
+    }
+}
